@@ -1,7 +1,7 @@
 /* global self, caches, fetch, Request */
 // vite-offline.ts fills these two in and writes the result to dist/sw.js.
-const VERSION = 'b165ff0edced';
-const FILES = ["./assets/index-C-32uI-7.js","./assets/index-DZMv6m1N.css","./assets/nunito-cyrillic-ext-wght-normal-D4X5GqEv.woff2","./assets/nunito-cyrillic-wght-normal-CY6AOgYE.woff2","./assets/nunito-latin-ext-wght-normal-CXYtwYOx.woff2","./assets/nunito-latin-wght-normal-BzFMHfZw.woff2","./assets/nunito-vietnamese-wght-normal-U01xdrZh.woff2","./assets/world-BkgzcpL_.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon-full.png","./icon.svg","./","./manifest.webmanifest"];
+const VERSION = 'aff7279dd902';
+const FILES = ["./assets/index-BN__UIJK.js","./assets/index-DZMv6m1N.css","./assets/nunito-cyrillic-ext-wght-normal-D4X5GqEv.woff2","./assets/nunito-cyrillic-wght-normal-CY6AOgYE.woff2","./assets/nunito-latin-ext-wght-normal-CXYtwYOx.woff2","./assets/nunito-latin-wght-normal-BzFMHfZw.woff2","./assets/nunito-vietnamese-wght-normal-U01xdrZh.woff2","./assets/world-CMokh2DE.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon-full.png","./icon.svg","./","./manifest.webmanifest"];
 
 const PREFIX = 'lost-luggage-';
 const CACHE = PREFIX + VERSION;
